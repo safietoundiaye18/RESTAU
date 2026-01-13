@@ -9,6 +9,9 @@ body{
     background-size: cover;
     
 }
+.list{
+    display: flex;
+}
 
 header{
     position: fixed;
